@@ -17,3 +17,6 @@ Your audience will require a short while to decide if your subject is attractive
 [https://m.shortstack.page/5BkXMJ](What Should a Personal Statement Include?)
 [https://www.b2bco.com/personalstatementwritingservices](Why don’t you just give them your personal statement and join the class?)
 [http://socialnetwork.linkz.us/blogs/3860/Why-Is-It-Crucial-to-Have-a-Personal-Statement-for](Why Is It Crucial to Have a Personal Statement for Graduate School)
+[url=https://rankmywriter.com/edubirdie-com-review]coupon for edubirdie[/url]
+<a href="https://payforessay.net/writers/olivia-campbell">OliviaCampbell</a>
+<img src="https://pv-student.cz/wp-content/uploads/2019/03/obucheniezarubezhombesplatno.jpg" alt="/">
