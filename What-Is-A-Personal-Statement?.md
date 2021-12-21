@@ -1,4 +1,4 @@
-You'll come across various varsities in schools, and in most cases, they will present the teacher with a list of requirements that you should follow to the next academic level. It helps a lot to be particular about what you want to submit as a student. Many times, individuals have commitments that consume most of their time [https://www.personalstatementwritingservices.net/](personal statement writing company). As such, it becomes challenging to focus on each task at hand and accomplish the set targets. 
+You'll come across various varsities in schools, and in most cases, they will present the teacher with a list of requirements that you should follow to the next academic level. It helps a lot to be particular about what you want to submit as a student. Many times, individuals have commitments that consume most of their time <a href="https://www.personalstatementwritingservices.net/">personal statement writing company</a>. As such, it becomes challenging to focus on each task at hand and accomplish the set targets. 
 When a student has to write a personal statement, it would be best if he or she takes a keen interest in the information that you are searching for. Remember, it is always good to save time when writing this essay. You can also use one of your laptops for quick research. Regardless of the vulnerability of the materials, you must be confident with the information that you are using to compile your report. 
 Below, we have some general requirements for a personal statement. They include: 
 
@@ -14,9 +14,6 @@ The logics' section should restate the objectives of the course and relate them 
 Your audience will require a short while to decide if your subject is attractive. Remember, a very impressive introduction is essential to capture the attention of your readers. If you fail to hook the readers, you'll lose the opportunity of scoring better grades. 
 
  ## More resources 
-[https://m.shortstack.page/5BkXMJ](What Should a Personal Statement Include?)
-[https://www.b2bco.com/personalstatementwritingservices](Why don’t you just give them your personal statement and join the class?)
-[http://socialnetwork.linkz.us/blogs/3860/Why-Is-It-Crucial-to-Have-a-Personal-Statement-for](Why Is It Crucial to Have a Personal Statement for Graduate School)
-[url=https://rankmywriter.com/edubirdie-com-review]coupon for edubirdie[/url]
-<a href="https://payforessay.net/writers/olivia-campbell">OliviaCampbell</a>
-<img src="https://pv-student.cz/wp-content/uploads/2019/03/obucheniezarubezhombesplatno.jpg" alt="/">
+<a href="https://notepin.co/shared/dvhndhx">Writing a Personal Statement for College</a>
+<a href="http://www.videoartworld.com/en/Shows/what-is-a-fulfilling-task-">What is a Fulfilling Task?</a>
+<a href="https://web.lakehouston.org/list/member/what-to-include-in-your-medical-school-essay-examples-16692">What to Include in your Medical School Essay Examples?</a>
