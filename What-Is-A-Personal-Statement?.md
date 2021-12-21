@@ -15,5 +15,7 @@ Your audience will require a short while to decide if your subject is attractive
 
  ## More resources 
 <a href="https://notepin.co/shared/dvhndhx">Writing a Personal Statement for College</a>
+
 <a href="http://www.videoartworld.com/en/Shows/what-is-a-fulfilling-task-">What is a Fulfilling Task?</a>
+
 <a href="https://web.lakehouston.org/list/member/what-to-include-in-your-medical-school-essay-examples-16692">What to Include in your Medical School Essay Examples?</a>
